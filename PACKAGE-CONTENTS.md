@@ -1,0 +1,22 @@
+# Package Contents
+
+- `src/index.ts` - context budget and prompt packing helpers
+- `src/cli.ts` - local CLI checker
+- `tests/context-budget.test.ts` - Vitest test suite
+- `examples/context-request.pass.json` - passing fixture
+- `examples/context-request.fail.json` - failing fixture
+- `examples/basic-demo.ts` - markdown report demo
+- `examples/packing-demo.ts` - prompt packing demo
+- `examples/failure-demo.ts` - failing report demo
+- `examples/nextjs-route-reference.ts` - Next.js API route reference
+- `docs/quickstart.md` - setup guide
+- `docs/context-budget-design.md` - design notes
+- `docs/failure-modes.md` - limitations and failure modes
+- `docs/provider-tokenizer-notes.md` - tokenizer caveats
+- `docs/production-checklist.md` - review checklist
+- `docs/ci-workflow.md` - CI reference
+- `README.md`
+- `LICENSE.md`
+- `REFUND-POLICY.md`
+- `BUYER-CHECKLIST.md`
+- `CHANGELOG.md`

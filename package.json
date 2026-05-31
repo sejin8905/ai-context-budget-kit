@@ -1,0 +1,50 @@
+{
+  "name": "ai-context-budget-kit",
+  "version": "0.1.0",
+  "description": "Free TypeScript starter kit for AI prompt context budgets, section packing, trim plans, and safe reports.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "ai-context-budget-check": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "scripts": {
+    "dev": "tsx examples/basic-demo.ts",
+    "demo:pack": "tsx examples/packing-demo.ts",
+    "demo:fail": "tsx examples/failure-demo.ts",
+    "cli:pass": "tsx src/cli.ts examples/context-request.pass.json",
+    "cli:fail": "tsx src/cli.ts examples/context-request.fail.json",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "ai",
+    "context-window",
+    "prompt-budget",
+    "llm",
+    "typescript",
+    "developer-tools",
+    "free"
+  ],
+  "author": "ArchiNode",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

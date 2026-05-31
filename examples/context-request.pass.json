@@ -1,0 +1,36 @@
+{
+  "model": {
+    "id": "demo-32k",
+    "displayName": "Demo 32k Context Model",
+    "contextWindowTokens": 32000,
+    "defaultReservedOutputTokens": 2000,
+    "maxInputTokens": 28000
+  },
+  "policy": {
+    "warningRatio": 0.85,
+    "hardLimitRatio": 1,
+    "includeRoleOverheadTokens": 4
+  },
+  "sections": [
+    {
+      "id": "system",
+      "role": "system",
+      "priority": "required",
+      "required": true,
+      "content": "You are a careful assistant. Use only the provided context and ask for review when the request is ambiguous."
+    },
+    {
+      "id": "task",
+      "role": "user",
+      "priority": "high",
+      "content": "Summarize the following support notes and return the three most important action items."
+    },
+    {
+      "id": "retrieved-context",
+      "role": "retrieved_context",
+      "priority": "medium",
+      "canTruncate": true,
+      "content": "Customer note A: login issue resolved. Customer note B: billing clarification needed. Customer note C: request callback tomorrow."
+    }
+  ]
+}

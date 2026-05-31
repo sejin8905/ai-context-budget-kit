@@ -1,0 +1,29 @@
+{
+  "model": {
+    "id": "demo-small-context",
+    "displayName": "Demo Small Context Model",
+    "contextWindowTokens": 300,
+    "defaultReservedOutputTokens": 120
+  },
+  "policy": {
+    "warningRatio": 0.75,
+    "hardLimitRatio": 1,
+    "maxSectionTokens": 120
+  },
+  "sections": [
+    {
+      "id": "system",
+      "role": "system",
+      "priority": "required",
+      "required": true,
+      "content": "You are a careful assistant. You must follow the output contract exactly and never ignore the developer instructions."
+    },
+    {
+      "id": "huge-retrieved-context",
+      "role": "retrieved_context",
+      "priority": "required",
+      "required": true,
+      "content": "This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate. This required retrieved context is intentionally too large. It repeats because the fixture is supposed to fail the budget gate."
+    }
+  ]
+}
